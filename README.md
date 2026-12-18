@@ -68,7 +68,7 @@ Outside class I've run a production studio for four summers, built websites for 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/project-oska.svg" alt="OSKA Drive Intelligence, fleet-safety web app demo" width="100%">
+      <a href="https://github.com/alyaqeen-albusaidi/oska-drive-intelligence"><img src="assets/project-oska.svg" alt="OSKA Drive Intelligence, fleet-safety web app demo" width="100%"></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://lnkd.in/dgvvCH4F"><img src="assets/project-redoasis.svg" alt="Red Oasis, NASA Space Apps Challenge 2026" width="100%"></a>
